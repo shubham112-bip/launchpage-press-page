@@ -102,6 +102,11 @@ a:focus-visible {
   padding: var(--space-xl) 0;
 }
 
+main[id],
+section[id] {
+  scroll-margin-top: 84px;
+}
+
 .visually-hidden {
   position: absolute;
   width: 1px;

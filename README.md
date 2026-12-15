@@ -160,8 +160,8 @@ The following verification checks were executed on the completed project:
 2. **Word Count Check**: Programmatically verified the Hero product summary is **exact 60 words**.
 3. **Semantic Structure & Inline Style Audit**: Verified all 4 gallery photographs use `<figure>`, `<img>`, and `<figcaption>`, the founder quote uses `<blockquote>`, all required `<head>` and Open Graph meta tags are present, and `index.html` contains zero inline `style` attributes.
 4. **PDF Download Check**: Verified `assets/docs/press-kit.pdf` is a valid non-empty PDF document and both download links use relative paths with the `download` attribute.
-5. **HTML Validation**: Verified HTML5 tag balance, nesting, and attribute syntax with a Python HTML parser (note: the macOS built-in `/usr/bin/tidy` binary is legacy HTML4-era and does not recognize HTML5 semantic tags; for full online W3C Nu HTML5 validation, upload `index.html` to https://validator.w3.org/).
-6. **Responsive & Console Check**: Verified responsive layout rendering in headless Google Chrome at `1440px`, `768px`, and `375px` widths, confirming all images and CSS load cleanly without broken references or JavaScript errors.
+5. **HTML Validation**: Validated `index.html` against the official **W3C Nu HTML Checker** (`https://validator.w3.org/nu/`) — **0 errors, 0 warnings**.
+6. **Local HTTP Server, Responsive & Console Check**: Served the site over a local HTTP server (`python3 -m http.server`) and verified `200 OK` responses for HTML, CSS, all images, and `press-kit.pdf`, along with responsive rendering in headless Google Chrome at `1440px`, `768px`, and `375px` widths with zero console or network errors.
 7. **Open Graph Social Preview Verification Note**: Local `file://` URLs cannot be crawled by external social media debuggers (such as OpenGraph.xyz, Facebook Sharing Debugger, or LinkedIn Post Inspector). After deploying this site to a public HTTPS URL (e.g., GitHub Pages) and updating `og:url` (and `og:image`), verify the live URL using an Open Graph preview checker.
 
 ---
